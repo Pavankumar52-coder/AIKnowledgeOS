@@ -1,0 +1,6 @@
+department,contact_name,email,slack_channel,escalation_sla
+IT Helpdesk,Alex Rivera,it-helpdesk@company.local,#it-support,4 hours
+HR Operations,Maya Lin,hr-ops@company.local,#ask-hr,1 business day
+Finance Payroll,Jordan Patel,payroll@company.local,#finance-help,2 business days
+Physical Security,Samira Khan,security@company.local,#sec-ops,15 minutes
+Release Engineering,Devon Brooks,releng@company.local,#deployments,30 minutes

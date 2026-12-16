@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" role="img" aria-label="AI Knowledge OS app icon">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563EB"/><stop offset="1" stop-color="#6D4AFF"/></linearGradient></defs>
+  <rect x="4" y="4" width="184" height="184" rx="42" fill="#F8FAFC"/>
+  <g transform="translate(17 18)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M79 82 V49 M79 62 L51 38 M79 62 L107 38 M51 38 L38 25 M107 38 L120 25" fill="none" stroke="url(#g)" stroke-width="8"/>
+    <circle cx="38" cy="25" r="9" fill="#2563EB"/><circle cx="120" cy="25" r="9" fill="#6D4AFF"/>
+    <circle cx="51" cy="38" r="7" fill="#3970EE"/><circle cx="107" cy="38" r="7" fill="#5B5BEF"/><circle cx="79" cy="49" r="8" fill="#4F46E5"/>
+    <path d="M79 99 C61 84 34 81 12 88 V139 C38 133 61 140 79 156 C97 140 120 133 146 139 V88 C124 81 97 84 79 99Z" fill="none" stroke="url(#g)" stroke-width="9"/>
+    <path d="M79 99 V156" fill="none" stroke="#4F46E5" stroke-width="6"/>
+    <path d="M24 102 C43 99 58 103 69 111 M134 102 C115 99 100 103 89 111" fill="none" stroke="#93A8F8" stroke-width="4"/>
+  </g>
+</svg>
