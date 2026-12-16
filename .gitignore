@@ -1,18 +1,18 @@
 # Environment & Secrets
 .env
-backend/.env
-*.env.local
+.env.*
+!.env.example
+!**/.env.example
 
 # Python & Virtual Environments
 __pycache__/
 *.py[cod]
-*$py.class
 .venv/
 venv/
 env/
 .pytest_cache/
 
-# Local Databases, Vector Stores & Runtime State
+# Local Databases & Runtime State
 backend/chroma_db/
 backend/knowledge_os.db
 backend/access_policies.json
@@ -23,10 +23,11 @@ backend/wiki_storage/
 *.sqlite3
 
 # Node / Frontend
-frontend/node_modules/
-frontend/dist/
 node_modules/
+frontend/node_modules/
 dist/
+frontend/dist/
+build/
 
 # Logs & OS Files
 *.log
